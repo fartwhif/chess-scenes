@@ -1,4 +1,8 @@
-# Licensing
+# Chess Scene Backgrounds
+
+Atmospheric backgrounds for chess games, generated with Stable Diffusion. PNG renders are stored in `images/`, with compressed WebP versions in `images_small/` for web use. Generation prompts and scripts are included.
+
+## Licensing
 
 This repository contains original code, configuration, and documentation, generated images, and third-party license notices.
 
