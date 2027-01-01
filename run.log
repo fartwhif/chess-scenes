@@ -1,0 +1,1995 @@
+C:\chess-scenes\run_comfy.py:6: SyntaxWarning: invalid escape sequence '\c'
+  Reads C:\chess-scenes\prompts.json, writes C:\chess-scenes\images\<theme-slug>.png
+[20:00:59] progress 10 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.9h
+[20:00:59] progress 10 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.9h
+[20:01:10] progress 20 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.9h
+[20:01:10] progress 20 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.9h
+[20:01:20] progress 30 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.9h
+
+[20:01:30] progress 40 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.9h
+[20:01:30] progress 40 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.9h
+[20:01:41] progress 50 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.9h
+[20:01:41] progress 50 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.9h
+[20:01:51] progress 60 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.9h
+[20:01:51] progress 60 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.9h
+[20:02:01] progress 70 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+[20:02:01] progress 70 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+[20:02:12] progress 80 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+[20:02:12] progress 80 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+[20:02:22] progress 90 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h[20:02:22] progress 90 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+
+[20:02:32] progress 100 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+
+[20:02:43] progress 110 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+
+[20:02:53] progress 120 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+[20:02:53] progress 120 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+[20:03:04] progress 130 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h[20:03:04] progress 130 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+
+[20:03:14] progress 140 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+[20:03:14] progress 140 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+[20:03:24] progress 150 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h[20:03:24] progress 150 done, 0 skipped, 0 failed | 0.97 img/s | ETA 2.8h
+
+[20:03:35] progress 160 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:03:35] progress 160 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:03:46] progress 170 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:03:46] progress 170 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:03:56] progress 180 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:03:56] progress 180 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:04:07] progress 190 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:04:07] progress 190 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:04:17] progress 200 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:04:17] progress 200 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:04:27] progress 210 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:04:27] progress 210 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:04:38] progress 220 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+
+[20:04:48] progress 230 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:04:48] progress 230 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:04:58] progress 240 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:04:58] progress 240 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:05:09] progress 250 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:05:09] progress 250 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:05:19] progress 260 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:05:19] progress 260 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:05:30] progress 270 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:05:30] progress 270 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:05:40] progress 280 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h[20:05:40] progress 280 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+
+[20:05:50] progress 290 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:05:50] progress 290 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:06:01] progress 300 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h[20:06:01] progress 300 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:06:11] progress 310 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:06:11] progress 310 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:06:21] progress 320 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:06:21] progress 320 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:06:32] progress 330 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:06:32] progress 330 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:06:42] progress 340 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:06:42] progress 340 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:06:53] progress 350 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:06:53] progress 350 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:07:03] progress 360 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:07:03] progress 360 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:07:13] progress 370 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:07:13] progress 370 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:07:24] progress 380 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:07:24] progress 380 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:07:34] progress 390 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+
+[20:07:44] progress 400 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+
+[20:07:55] progress 410 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:07:55] progress 410 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:08:05] progress 420 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:08:05] progress 420 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:08:15] progress 430 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h[20:08:15] progress 430 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+
+[20:08:26] progress 440 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:08:26] progress 440 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:08:36] progress 450 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+
+[20:08:47] progress 460 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:08:47] progress 460 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:08:58] progress 470 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:08:58] progress 470 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.8h
+[20:09:08] progress 480 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:09:08] progress 480 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:09:19] progress 490 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:09:19] progress 490 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:09:29] progress 500 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:09:29] progress 500 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:09:39] progress 510 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:09:50] progress 520 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:09:50] progress 520 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:10:00] progress 530 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:10:00] progress 530 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:10:11] progress 540 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:10:11] progress 540 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:10:22] progress 550 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:10:22] progress 550 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:10:32] progress 560 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:10:43] progress 570 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:10:43] progress 570 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:10:53] progress 580 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:10:53] progress 580 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:11:03] progress 590 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:11:03] progress 590 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:11:14] progress 600 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:11:24] progress 610 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:11:34] progress 620 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:11:34] progress 620 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:11:45] progress 630 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:11:45] progress 630 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:11:55] progress 640 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:11:55] progress 640 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:12:06] progress 650 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:12:16] progress 660 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:12:16] progress 660 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:12:26] progress 670 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:12:26] progress 670 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:12:37] progress 680 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:12:37] progress 680 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:12:47] progress 690 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:12:47] progress 690 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:12:58] progress 700 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:12:58] progress 700 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:13:08] progress 710 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:13:08] progress 710 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:13:18] progress 720 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:13:18] progress 720 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:13:29] progress 730 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:13:29] progress 730 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:13:39] progress 740 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:13:39] progress 740 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:13:49] progress 750 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:13:49] progress 750 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:14:00] progress 760 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:14:10] progress 770 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:14:10] progress 770 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:14:21] progress 780 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:14:21] progress 780 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:14:33] progress 790 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:14:33] progress 790 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:14:43] progress 800 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:14:43] progress 800 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:14:53] progress 810 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:14:53] progress 810 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:15:04] progress 820 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:15:04] progress 820 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+[20:15:14] progress 830 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:15:14] progress 830 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:15:25] progress 840 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:15:36] progress 850 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h[20:15:36] progress 850 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.7h
+
+[20:15:46] progress 860 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:15:46] progress 860 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:15:56] progress 870 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+
+[20:16:07] progress 880 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:16:07] progress 880 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:16:17] progress 890 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:16:17] progress 890 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:16:28] progress 900 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+
+[20:16:42] progress 910 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:16:42] progress 910 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:16:52] progress 920 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:16:52] progress 920 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:17:03] progress 930 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:17:03] progress 930 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:17:13] progress 940 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:17:13] progress 940 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:17:24] progress 950 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+
+[20:17:34] progress 960 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+
+[20:17:44] progress 970 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+
+[20:17:55] progress 980 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:17:55] progress 980 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:18:05] progress 990 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:18:05] progress 990 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:18:16] progress 1000 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h[20:18:16] progress 1000 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+
+[20:18:26] progress 1010 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h[20:18:26] progress 1010 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+
+[20:18:36] progress 1020 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h[20:18:36] progress 1020 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+
+[20:18:47] progress 1030 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h[20:18:47] progress 1030 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+
+[20:18:57] progress 1040 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:18:57] progress 1040 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+[20:19:07] progress 1050 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h[20:19:07] progress 1050 done, 0 skipped, 0 failed | 0.96 img/s | ETA 2.6h
+
+[20:19:20] progress 1060 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+
+[20:19:30] progress 1070 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h[20:19:30] progress 1070 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+
+[20:19:41] progress 1080 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:19:41] progress 1080 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:19:51] progress 1090 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h[20:19:51] progress 1090 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+
+[20:20:02] progress 1100 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+
+[20:20:12] progress 1110 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+
+[20:20:22] progress 1120 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h[20:20:22] progress 1120 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+
+[20:20:34] progress 1130 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:20:34] progress 1130 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:20:44] progress 1140 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:20:44] progress 1140 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:20:55] progress 1150 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:20:55] progress 1150 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:21:05] progress 1160 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:21:05] progress 1160 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:21:15] progress 1170 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h[20:21:15] progress 1170 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+
+[20:21:26] progress 1180 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+
+[20:21:36] progress 1190 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:21:36] progress 1190 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:21:47] progress 1200 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:21:47] progress 1200 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:21:57] progress 1210 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:21:57] progress 1210 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:22:08] progress 1220 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:22:08] progress 1220 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:22:18] progress 1230 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:22:18] progress 1230 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.6h
+[20:22:28] progress 1240 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h[20:22:28] progress 1240 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:22:40] progress 1250 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:22:40] progress 1250 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:22:50] progress 1260 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:23:01] progress 1270 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:23:11] progress 1280 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:23:11] progress 1280 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:23:22] progress 1290 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:23:22] progress 1290 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:23:32] progress 1300 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:23:32] progress 1300 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:23:42] progress 1310 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:23:53] progress 1320 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:23:53] progress 1320 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:24:04] progress 1330 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h[20:24:04] progress 1330 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:24:15] progress 1340 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:24:15] progress 1340 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:24:25] progress 1350 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:24:35] progress 1360 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h[20:24:35] progress 1360 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:24:46] progress 1370 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:24:46] progress 1370 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:24:56] progress 1380 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:24:56] progress 1380 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:25:07] progress 1390 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:25:07] progress 1390 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:25:17] progress 1400 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h[20:25:17] progress 1400 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:25:27] progress 1410 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:25:38] progress 1420 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:25:48] progress 1430 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h[20:25:48] progress 1430 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:26:00] progress 1440 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:26:00] progress 1440 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:26:10] progress 1450 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:26:20] progress 1460 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:26:20] progress 1460 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:26:31] progress 1470 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:26:31] progress 1470 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:26:41] progress 1480 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:26:41] progress 1480 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:26:52] progress 1490 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:26:52] progress 1490 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:27:02] progress 1500 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:27:02] progress 1500 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:27:13] progress 1510 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:27:23] progress 1520 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:27:23] progress 1520 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:27:33] progress 1530 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:27:44] progress 1540 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:27:44] progress 1540 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:27:54] progress 1550 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:27:54] progress 1550 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:28:05] progress 1560 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:28:15] progress 1570 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:28:15] progress 1570 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:28:26] progress 1580 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h[20:28:26] progress 1580 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+[20:28:37] progress 1590 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.5h
+
+[20:28:47] progress 1600 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:28:59] progress 1610 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:28:59] progress 1610 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:29:10] progress 1620 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:29:10] progress 1620 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:29:21] progress 1630 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:29:21] progress 1630 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:29:31] progress 1640 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:29:31] progress 1640 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:29:41] progress 1650 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h[20:29:41] progress 1650 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:29:52] progress 1660 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:29:52] progress 1660 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:30:03] progress 1670 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:30:03] progress 1670 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:30:14] progress 1680 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h[20:30:14] progress 1680 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:30:24] progress 1690 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:30:35] progress 1700 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:30:35] progress 1700 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:30:45] progress 1710 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:30:45] progress 1710 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:30:55] progress 1720 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:31:06] progress 1730 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h[20:31:06] progress 1730 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:31:16] progress 1740 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:31:28] progress 1750 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:31:28] progress 1750 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:31:38] progress 1760 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:31:38] progress 1760 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:31:48] progress 1770 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:31:48] progress 1770 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:31:59] progress 1780 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:31:59] progress 1780 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:32:09] progress 1790 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h[20:32:09] progress 1790 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:32:20] progress 1800 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:32:30] progress 1810 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:32:30] progress 1810 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:32:41] progress 1820 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:32:52] progress 1830 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:33:02] progress 1840 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:33:12] progress 1850 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:33:23] progress 1860 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:33:23] progress 1860 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:33:33] progress 1870 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h[20:33:33] progress 1870 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:33:44] progress 1880 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:33:44] progress 1880 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:33:54] progress 1890 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:34:04] progress 1900 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:34:04] progress 1900 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:34:15] progress 1910 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:34:15] progress 1910 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:34:25] progress 1920 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:34:25] progress 1920 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:34:36] progress 1930 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h[20:34:36] progress 1930 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+
+[20:34:46] progress 1940 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:34:46] progress 1940 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.4h
+[20:34:57] progress 1950 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:34:57] progress 1950 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:35:08] progress 1960 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:35:18] progress 1970 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:35:18] progress 1970 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:35:28] progress 1980 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h[20:35:28] progress 1980 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:35:39] progress 1990 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:35:39] progress 1990 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:35:49] progress 2000 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:35:49] progress 2000 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:35:59] progress 2010 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h[20:35:59] progress 2010 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:36:10] progress 2020 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:36:10] progress 2020 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:36:20] progress 2030 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h[20:36:20] progress 2030 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:36:31] progress 2040 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h[20:36:31] progress 2040 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:36:41] progress 2050 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:36:41] progress 2050 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:36:53] progress 2060 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:37:03] progress 2070 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h[20:37:03] progress 2070 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:37:14] progress 2080 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:37:14] progress 2080 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:37:24] progress 2090 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:37:24] progress 2090 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:37:34] progress 2100 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h[20:37:34] progress 2100 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:37:45] progress 2110 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:37:55] progress 2120 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:37:55] progress 2120 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:38:06] progress 2130 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:38:06] progress 2130 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:38:16] progress 2140 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:38:16] progress 2140 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:38:26] progress 2150 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h[20:38:26] progress 2150 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:38:38] progress 2160 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:38:48] progress 2170 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:38:48] progress 2170 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:38:59] progress 2180 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:39:09] progress 2190 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:39:09] progress 2190 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:39:19] progress 2200 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h[20:39:19] progress 2200 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:39:30] progress 2210 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h[20:39:30] progress 2210 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:39:40] progress 2220 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:39:40] progress 2220 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:39:51] progress 2230 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:40:01] progress 2240 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:40:01] progress 2240 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:40:12] progress 2250 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h[20:40:12] progress 2250 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:40:22] progress 2260 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:40:22] progress 2260 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+[20:40:34] progress 2270 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:40:44] progress 2280 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.3h
+
+[20:40:54] progress 2290 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:40:54] progress 2290 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:41:05] progress 2300 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:41:05] progress 2300 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:41:15] progress 2310 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:41:15] progress 2310 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:41:26] progress 2320 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:41:26] progress 2320 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:41:36] progress 2330 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:41:36] progress 2330 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:41:46] progress 2340 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:41:46] progress 2340 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:41:57] progress 2350 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:42:07] progress 2360 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:42:07] progress 2360 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:42:19] progress 2370 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:42:19] progress 2370 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:42:29] progress 2380 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:42:29] progress 2380 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:42:42] progress 2390 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:42:42] progress 2390 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:42:53] progress 2400 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:43:04] progress 2410 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:43:04] progress 2410 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:43:15] progress 2420 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:43:15] progress 2420 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:43:26] progress 2430 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:43:26] progress 2430 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:43:36] progress 2440 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:43:36] progress 2440 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:43:47] progress 2450 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:43:47] progress 2450 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:43:57] progress 2460 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:43:57] progress 2460 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:44:08] progress 2470 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:44:08] progress 2470 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:44:18] progress 2480 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:44:18] progress 2480 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:44:29] progress 2490 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:44:29] progress 2490 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:44:40] progress 2500 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:44:40] progress 2500 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:44:53] progress 2510 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:44:53] progress 2510 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:45:04] progress 2520 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:45:15] progress 2530 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:45:26] progress 2540 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:45:26] progress 2540 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:45:37] progress 2550 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:45:48] progress 2560 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:45:48] progress 2560 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:45:58] progress 2570 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:46:09] progress 2580 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:46:09] progress 2580 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+[20:46:19] progress 2590 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:46:19] progress 2590 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:46:29] progress 2600 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:46:40] progress 2610 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:46:40] progress 2610 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:46:51] progress 2620 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:46:51] progress 2620 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:47:02] progress 2630 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:47:13] progress 2640 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:47:13] progress 2640 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:47:23] progress 2650 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h[20:47:23] progress 2650 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.2h
+
+[20:47:34] progress 2660 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:47:44] progress 2670 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h[20:47:44] progress 2670 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:47:54] progress 2680 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:47:54] progress 2680 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:48:05] progress 2690 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:48:05] progress 2690 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:48:15] progress 2700 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:48:15] progress 2700 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:48:26] progress 2710 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:48:26] progress 2710 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:48:38] progress 2720 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h[20:48:38] progress 2720 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:48:50] progress 2730 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:49:01] progress 2740 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:49:01] progress 2740 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:49:12] progress 2750 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h[20:49:12] progress 2750 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:49:24] progress 2760 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:49:24] progress 2760 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:49:35] progress 2770 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h[20:49:35] progress 2770 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:49:45] progress 2780 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:49:56] progress 2790 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h[20:49:56] progress 2790 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:50:06] progress 2800 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:50:17] progress 2810 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:50:27] progress 2820 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:50:27] progress 2820 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:50:39] progress 2830 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h[20:50:39] progress 2830 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:50:50] progress 2840 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:50:50] progress 2840 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:51:00] progress 2850 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:51:00] progress 2850 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:51:11] progress 2860 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h[20:51:11] progress 2860 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:51:21] progress 2870 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h[20:51:21] progress 2870 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:51:31] progress 2880 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h[20:51:31] progress 2880 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:51:42] progress 2890 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:51:52] progress 2900 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:52:04] progress 2910 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:52:04] progress 2910 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:52:14] progress 2920 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:52:25] progress 2930 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:52:25] progress 2930 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:52:35] progress 2940 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:52:35] progress 2940 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:52:45] progress 2950 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:52:45] progress 2950 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:52:56] progress 2960 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:52:56] progress 2960 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:53:07] progress 2970 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:53:19] progress 2980 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h[20:53:19] progress 2980 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:53:29] progress 2990 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h[20:53:29] progress 2990 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:53:40] progress 3000 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:53:40] progress 3000 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+[20:53:50] progress 3010 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h[20:53:50] progress 3010 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.1h
+
+[20:54:01] progress 3020 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:54:01] progress 3020 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:54:12] progress 3030 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:54:23] progress 3040 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:54:33] progress 3050 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:54:33] progress 3050 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:54:44] progress 3060 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:54:44] progress 3060 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:54:54] progress 3070 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:55:05] progress 3080 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:55:05] progress 3080 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:55:15] progress 3090 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:55:15] progress 3090 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:55:25] progress 3100 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:55:25] progress 3100 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:55:36] progress 3110 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:55:46] progress 3120 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:55:56] progress 3130 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:55:56] progress 3130 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:56:07] progress 3140 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:56:07] progress 3140 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:56:17] progress 3150 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:56:17] progress 3150 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:56:28] progress 3160 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:56:28] progress 3160 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:56:38] progress 3170 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:56:38] progress 3170 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:56:49] progress 3180 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:56:49] progress 3180 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:56:59] progress 3190 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:56:59] progress 3190 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:57:11] progress 3200 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:57:21] progress 3210 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:57:21] progress 3210 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:57:31] progress 3220 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:57:31] progress 3220 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:57:42] progress 3230 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:57:42] progress 3230 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:57:52] progress 3240 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:57:52] progress 3240 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:58:04] progress 3250 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:58:16] progress 3260 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:58:16] progress 3260 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:58:26] progress 3270 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:58:37] progress 3280 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:58:37] progress 3280 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:58:47] progress 3290 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:58:58] progress 3300 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:59:08] progress 3310 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:59:19] progress 3320 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:59:30] progress 3330 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[20:59:30] progress 3330 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[20:59:40] progress 3340 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:59:40] progress 3340 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:59:52] progress 3350 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[20:59:52] progress 3350 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+[21:00:02] progress 3360 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h[21:00:02] progress 3360 done, 0 skipped, 0 failed | 0.95 img/s | ETA 2.0h
+
+[21:00:14] progress 3370 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:00:25] progress 3380 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:00:36] progress 3390 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h[21:00:36] progress 3390 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:00:46] progress 3400 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h[21:00:46] progress 3400 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:00:56] progress 3410 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h[21:00:56] progress 3410 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:01:07] progress 3420 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+[21:01:07] progress 3420 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+[21:01:17] progress 3430 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h[21:01:17] progress 3430 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:01:28] progress 3440 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:01:38] progress 3450 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:01:49] progress 3460 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+[21:01:49] progress 3460 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+[21:01:59] progress 3470 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h[21:01:59] progress 3470 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:02:09] progress 3480 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+[21:02:09] progress 3480 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+[21:02:20] progress 3490 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h[21:02:20] progress 3490 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:02:30] progress 3500 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:02:41] progress 3510 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h[21:02:41] progress 3510 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:02:52] progress 3520 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:03:02] progress 3530 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h[21:03:02] progress 3530 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+[21:03:13] progress 3540 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+[21:03:13] progress 3540 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+[21:03:24] progress 3550 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+[21:03:24] progress 3550 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+[21:03:36] progress 3560 done, 0 skipped, 0 failed | 0.95 img/s | ETA 1.9h
+
+[21:03:47] progress 3570 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h[21:03:47] progress 3570 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+
+[21:04:00] progress 3580 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h[21:04:00] progress 3580 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+
+[21:04:11] progress 3590 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+
+[21:04:22] progress 3600 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h[21:04:22] progress 3600 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+
+[21:04:33] progress 3610 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+[21:04:33] progress 3610 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+[21:04:43] progress 3620 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+[21:04:43] progress 3620 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+[21:04:55] progress 3630 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h[21:04:55] progress 3630 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+
+[21:05:06] progress 3640 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h[21:05:06] progress 3640 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+
+[21:05:16] progress 3650 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+
+[21:05:27] progress 3660 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+[21:05:27] progress 3660 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+[21:05:38] progress 3670 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h[21:05:38] progress 3670 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+
+[21:05:49] progress 3680 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+
+[21:05:59] progress 3690 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h[21:05:59] progress 3690 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+
+[21:06:11] progress 3700 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h[21:06:11] progress 3700 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+
+[21:06:22] progress 3710 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h[21:06:22] progress 3710 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.9h
+
+[21:06:33] progress 3720 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:06:33] progress 3720 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:06:43] progress 3730 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:06:43] progress 3730 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:06:55] progress 3740 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:06:55] progress 3740 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:07:05] progress 3750 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:07:05] progress 3750 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:07:16] progress 3760 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:07:16] progress 3760 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:07:26] progress 3770 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:07:36] progress 3780 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:07:47] progress 3790 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:07:47] progress 3790 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:07:58] progress 3800 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:07:58] progress 3800 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:08:09] progress 3810 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:08:09] progress 3810 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:08:20] progress 3820 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:08:20] progress 3820 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:08:32] progress 3830 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:08:43] progress 3840 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:08:43] progress 3840 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:08:55] progress 3850 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:08:55] progress 3850 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:09:05] progress 3860 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:09:17] progress 3870 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:09:17] progress 3870 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:09:27] progress 3880 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:09:27] progress 3880 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:09:37] progress 3890 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:09:48] progress 3900 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:09:48] progress 3900 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:09:59] progress 3910 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:10:10] progress 3920 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:10:20] progress 3930 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:10:20] progress 3930 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:10:30] progress 3940 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:10:30] progress 3940 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:10:42] progress 3950 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:10:42] progress 3950 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:10:52] progress 3960 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:10:52] progress 3960 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:11:03] progress 3970 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:11:03] progress 3970 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:11:14] progress 3980 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:11:14] progress 3980 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:11:25] progress 3990 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:11:25] progress 3990 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:11:37] progress 4000 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:11:37] progress 4000 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:11:47] progress 4010 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:11:47] progress 4010 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:11:58] progress 4020 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:12:08] progress 4030 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:12:19] progress 4040 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:12:19] progress 4040 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+[21:12:30] progress 4050 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:12:40] progress 4060 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h[21:12:40] progress 4060 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.8h
+
+[21:12:51] progress 4070 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:12:51] progress 4070 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:13:01] progress 4080 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:13:01] progress 4080 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:13:12] progress 4090 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:13:12] progress 4090 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:13:22] progress 4100 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:13:22] progress 4100 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:13:33] progress 4110 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:13:33] progress 4110 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:13:44] progress 4120 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:13:44] progress 4120 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:13:54] progress 4130 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:13:54] progress 4130 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:14:05] progress 4140 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:14:05] progress 4140 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:14:15] progress 4150 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:14:15] progress 4150 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:14:26] progress 4160 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:14:26] progress 4160 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:14:37] progress 4170 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:14:37] progress 4170 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:14:49] progress 4180 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:14:49] progress 4180 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:14:59] progress 4190 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:14:59] progress 4190 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:15:10] progress 4200 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:15:10] progress 4200 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:15:20] progress 4210 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:15:31] progress 4220 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:15:31] progress 4220 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:15:42] progress 4230 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:15:42] progress 4230 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:15:52] progress 4240 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:15:52] progress 4240 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:16:03] progress 4250 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:16:13] progress 4260 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:16:13] progress 4260 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:16:23] progress 4270 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:16:23] progress 4270 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:16:34] progress 4280 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:16:34] progress 4280 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:16:44] progress 4290 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:16:44] progress 4290 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:16:55] progress 4300 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:16:55] progress 4300 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:17:05] progress 4310 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:17:15] progress 4320 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:17:27] progress 4330 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:17:37] progress 4340 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:17:37] progress 4340 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:17:48] progress 4350 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:17:48] progress 4350 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:17:59] progress 4360 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:18:09] progress 4370 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:18:09] progress 4370 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:18:20] progress 4380 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:18:20] progress 4380 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+[21:18:31] progress 4390 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:18:31] progress 4390 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:18:44] progress 4400 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h[21:18:44] progress 4400 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.7h
+
+[21:18:55] progress 4410 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:19:07] progress 4420 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:19:07] progress 4420 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:19:18] progress 4430 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:19:18] progress 4430 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:19:28] progress 4440 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:19:28] progress 4440 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:19:39] progress 4450 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:19:39] progress 4450 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:19:49] progress 4460 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:20:00] progress 4470 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:20:00] progress 4470 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:20:10] progress 4480 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:20:10] progress 4480 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:20:21] progress 4490 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:20:21] progress 4490 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:20:32] progress 4500 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:20:32] progress 4500 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:20:42] progress 4510 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:20:54] progress 4520 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:21:04] progress 4530 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:21:04] progress 4530 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:21:16] progress 4540 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:21:26] progress 4550 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:21:26] progress 4550 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:21:38] progress 4560 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:21:38] progress 4560 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:21:49] progress 4570 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:21:49] progress 4570 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:22:00] progress 4580 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:22:14] progress 4590 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:22:14] progress 4590 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:22:24] progress 4600 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:22:24] progress 4600 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:22:35] progress 4610 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:22:35] progress 4610 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:22:46] progress 4620 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:22:46] progress 4620 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:22:56] progress 4630 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:22:56] progress 4630 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:23:07] progress 4640 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:23:07] progress 4640 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:23:18] progress 4650 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:23:18] progress 4650 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:23:29] progress 4660 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:23:39] progress 4670 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:23:51] progress 4680 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:23:51] progress 4680 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:24:01] progress 4690 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:24:11] progress 4700 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:24:11] progress 4700 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:24:22] progress 4710 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:24:32] progress 4720 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h[21:24:32] progress 4720 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:24:43] progress 4730 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:24:53] progress 4740 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+
+[21:25:04] progress 4750 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:25:04] progress 4750 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.6h
+[21:25:14] progress 4760 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:25:14] progress 4760 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:25:25] progress 4770 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:25:35] progress 4780 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:25:46] progress 4790 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:25:46] progress 4790 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:25:57] progress 4800 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:25:57] progress 4800 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:26:07] progress 4810 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:26:07] progress 4810 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:26:18] progress 4820 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:26:18] progress 4820 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:26:28] progress 4830 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:26:28] progress 4830 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:26:39] progress 4840 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:26:50] progress 4850 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:26:50] progress 4850 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:27:00] progress 4860 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:27:13] progress 4870 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:27:24] progress 4880 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:27:34] progress 4890 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:27:34] progress 4890 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:27:45] progress 4900 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:27:56] progress 4910 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:27:56] progress 4910 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:28:07] progress 4920 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:28:07] progress 4920 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:28:17] progress 4930 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:28:28] progress 4940 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:28:28] progress 4940 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:28:38] progress 4950 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:28:38] progress 4950 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:28:49] progress 4960 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:28:49] progress 4960 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:28:59] progress 4970 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:28:59] progress 4970 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:29:10] progress 4980 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:29:10] progress 4980 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:29:20] progress 4990 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:29:20] progress 4990 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:29:30] progress 5000 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:29:30] progress 5000 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:29:42] progress 5010 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:29:52] progress 5020 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:29:52] progress 5020 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:30:06] progress 5030 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:30:06] progress 5030 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:30:16] progress 5040 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:30:16] progress 5040 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:30:26] progress 5050 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:30:26] progress 5050 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:30:37] progress 5060 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:30:37] progress 5060 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:30:49] progress 5070 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h[21:30:49] progress 5070 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+
+[21:31:00] progress 5080 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:31:00] progress 5080 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:31:10] progress 5090 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:31:10] progress 5090 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.5h
+[21:31:21] progress 5100 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:31:21] progress 5100 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:31:32] progress 5110 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:31:32] progress 5110 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:31:43] progress 5120 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:31:43] progress 5120 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:31:54] progress 5130 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:31:54] progress 5130 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:32:05] progress 5140 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:32:16] progress 5150 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:32:16] progress 5150 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:32:26] progress 5160 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:32:26] progress 5160 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:32:36] progress 5170 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:32:48] progress 5180 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:32:48] progress 5180 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:32:59] progress 5190 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:32:59] progress 5190 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:33:11] progress 5200 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:33:11] progress 5200 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:33:21] progress 5210 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:33:21] progress 5210 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:33:33] progress 5220 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:33:33] progress 5220 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:33:43] progress 5230 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:33:54] progress 5240 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:34:05] progress 5250 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:34:05] progress 5250 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:34:15] progress 5260 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:34:15] progress 5260 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:34:26] progress 5270 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:34:36] progress 5280 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:34:48] progress 5290 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:34:48] progress 5290 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:34:59] progress 5300 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:35:10] progress 5310 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:35:10] progress 5310 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:35:22] progress 5320 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:35:22] progress 5320 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:35:32] progress 5330 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:35:32] progress 5330 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:35:43] progress 5340 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:35:53] progress 5350 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:35:53] progress 5350 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:36:04] progress 5360 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:36:04] progress 5360 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:36:14] progress 5370 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:36:14] progress 5370 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+[21:36:24] progress 5380 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:36:36] progress 5390 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:36:36] progress 5390 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:36:46] progress 5400 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:36:57] progress 5410 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:36:57] progress 5410 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:37:07] progress 5420 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:37:07] progress 5420 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:37:19] progress 5430 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:37:19] progress 5430 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:37:29] progress 5440 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h[21:37:29] progress 5440 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.4h
+
+[21:37:40] progress 5450 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:37:40] progress 5450 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:37:50] progress 5460 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:37:50] progress 5460 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:38:00] progress 5470 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:38:00] progress 5470 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:38:11] progress 5480 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:38:11] progress 5480 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:38:21] progress 5490 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:38:21] progress 5490 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:38:32] progress 5500 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:38:32] progress 5500 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:38:45] progress 5510 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:38:45] progress 5510 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:38:57] progress 5520 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:38:57] progress 5520 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:39:07] progress 5530 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:39:18] progress 5540 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:39:18] progress 5540 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:39:28] progress 5550 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:39:39] progress 5560 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:39:39] progress 5560 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:39:49] progress 5570 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:39:49] progress 5570 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:39:59] progress 5580 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:39:59] progress 5580 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:40:11] progress 5590 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:40:11] progress 5590 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:40:21] progress 5600 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:40:32] progress 5610 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:40:32] progress 5610 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:40:42] progress 5620 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:40:53] progress 5630 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:40:53] progress 5630 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:41:03] progress 5640 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:41:03] progress 5640 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:41:14] progress 5650 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:41:24] progress 5660 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:41:24] progress 5660 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:41:35] progress 5670 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:41:46] progress 5680 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:41:46] progress 5680 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:41:56] progress 5690 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:41:56] progress 5690 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:42:07] progress 5700 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:42:17] progress 5710 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:42:28] progress 5720 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:42:28] progress 5720 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:42:38] progress 5730 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:42:38] progress 5730 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:42:50] progress 5740 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:43:01] progress 5750 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:43:01] progress 5750 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+[21:43:11] progress 5760 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h[21:43:11] progress 5760 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:43:22] progress 5770 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.3h
+
+[21:43:32] progress 5780 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:43:32] progress 5780 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:43:43] progress 5790 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:43:43] progress 5790 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:43:53] progress 5800 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:43:53] progress 5800 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:44:03] progress 5810 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:44:03] progress 5810 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:44:16] progress 5820 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:44:16] progress 5820 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:44:26] progress 5830 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:44:26] progress 5830 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:44:37] progress 5840 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:44:47] progress 5850 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:44:47] progress 5850 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:44:58] progress 5860 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:44:58] progress 5860 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:45:08] progress 5870 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:45:08] progress 5870 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:45:18] progress 5880 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:45:18] progress 5880 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:45:29] progress 5890 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:45:29] progress 5890 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:45:39] progress 5900 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:45:39] progress 5900 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:45:50] progress 5910 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:45:50] progress 5910 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:46:00] progress 5920 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h[21:46:00] progress 5920 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:46:10] progress 5930 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:46:10] progress 5930 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:46:21] progress 5940 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h[21:46:21] progress 5940 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:46:31] progress 5950 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:46:31] progress 5950 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:46:42] progress 5960 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:46:42] progress 5960 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:46:52] progress 5970 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:47:02] progress 5980 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:47:02] progress 5980 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:47:13] progress 5990 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h[21:47:13] progress 5990 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:47:23] progress 6000 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:47:33] progress 6010 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:47:44] progress 6020 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:47:44] progress 6020 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:47:54] progress 6030 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:48:04] progress 6040 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h[21:48:04] progress 6040 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:48:15] progress 6050 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:48:25] progress 6060 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:48:25] progress 6060 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:48:36] progress 6070 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h[21:48:36] progress 6070 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:48:46] progress 6080 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:48:46] progress 6080 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:48:57] progress 6090 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:49:07] progress 6100 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:49:07] progress 6100 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+[21:49:17] progress 6110 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.2h
+
+[21:49:28] progress 6120 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:49:28] progress 6120 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:49:38] progress 6130 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:49:38] progress 6130 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:49:48] progress 6140 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+
+[21:49:59] progress 6150 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+
+[21:50:09] progress 6160 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:50:09] progress 6160 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:50:20] progress 6170 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h[21:50:20] progress 6170 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+
+[21:50:30] progress 6180 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:50:30] progress 6180 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:50:41] progress 6190 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h[21:50:41] progress 6190 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+
+[21:50:51] progress 6200 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:50:51] progress 6200 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:51:01] progress 6210 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+
+[21:51:12] progress 6220 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:51:12] progress 6220 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:51:22] progress 6230 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+
+[21:51:33] progress 6240 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:51:33] progress 6240 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:51:43] progress 6250 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:51:43] progress 6250 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:51:54] progress 6260 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:51:54] progress 6260 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:52:04] progress 6270 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:52:04] progress 6270 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:52:14] progress 6280 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:52:14] progress 6280 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:52:25] progress 6290 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:52:25] progress 6290 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:52:35] progress 6300 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:52:35] progress 6300 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:52:46] progress 6310 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+
+[21:52:56] progress 6320 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:52:56] progress 6320 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:53:07] progress 6330 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:53:07] progress 6330 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:53:17] progress 6340 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:53:17] progress 6340 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:53:27] progress 6350 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h[21:53:27] progress 6350 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+
+[21:53:38] progress 6360 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:53:38] progress 6360 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:53:48] progress 6370 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:53:48] progress 6370 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:53:58] progress 6380 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:53:58] progress 6380 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:54:09] progress 6390 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h[21:54:09] progress 6390 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+
+[21:54:19] progress 6400 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:54:19] progress 6400 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:54:30] progress 6410 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+
+[21:54:40] progress 6420 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+
+[21:54:51] progress 6430 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h[21:54:51] progress 6430 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+
+[21:55:01] progress 6440 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:55:01] progress 6440 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.1h
+[21:55:11] progress 6450 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:55:11] progress 6450 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:55:22] progress 6460 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:55:22] progress 6460 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:55:32] progress 6470 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+
+[21:55:43] progress 6480 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:55:43] progress 6480 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:55:53] progress 6490 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:55:53] progress 6490 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:56:03] progress 6500 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:56:03] progress 6500 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:56:14] progress 6510 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+
+[21:56:24] progress 6520 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:56:24] progress 6520 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:56:35] progress 6530 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:56:35] progress 6530 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:56:45] progress 6540 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:56:45] progress 6540 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:56:55] progress 6550 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:56:55] progress 6550 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:57:06] progress 6560 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:57:06] progress 6560 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:57:16] progress 6570 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:57:16] progress 6570 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:57:27] progress 6580 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:57:27] progress 6580 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:57:37] progress 6590 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+
+[21:57:47] progress 6600 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:57:47] progress 6600 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:57:58] progress 6610 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:57:58] progress 6610 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:58:08] progress 6620 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:58:08] progress 6620 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:58:19] progress 6630 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:58:19] progress 6630 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:58:29] progress 6640 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h[21:58:29] progress 6640 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+
+[21:58:40] progress 6650 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:58:40] progress 6650 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:58:50] progress 6660 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+
+[21:59:01] progress 6670 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h[21:59:01] progress 6670 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+
+[21:59:11] progress 6680 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+
+[21:59:21] progress 6690 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:59:21] progress 6690 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:59:32] progress 6700 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:59:32] progress 6700 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[21:59:42] progress 6710 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h[21:59:42] progress 6710 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+
+[21:59:53] progress 6720 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+
+[22:00:03] progress 6730 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+
+[22:00:13] progress 6740 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[22:00:13] progress 6740 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[22:00:24] progress 6750 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[22:00:24] progress 6750 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[22:00:34] progress 6760 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[22:00:34] progress 6760 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[22:00:45] progress 6770 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[22:00:45] progress 6770 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+[22:00:55] progress 6780 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h[22:00:55] progress 6780 done, 0 skipped, 0 failed | 0.94 img/s | ETA 1.0h
+
+[22:01:06] progress 6790 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:01:06] progress 6790 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:01:16] progress 6800 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:01:16] progress 6800 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:01:26] progress 6810 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+
+[22:01:37] progress 6820 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:01:37] progress 6820 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:01:47] progress 6830 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h[22:01:47] progress 6830 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+
+[22:01:58] progress 6840 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:01:58] progress 6840 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:02:08] progress 6850 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:02:08] progress 6850 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:02:19] progress 6860 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:02:19] progress 6860 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:02:29] progress 6870 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h[22:02:29] progress 6870 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+
+[22:02:39] progress 6880 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:02:39] progress 6880 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:02:50] progress 6890 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:02:50] progress 6890 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:03:00] progress 6900 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:03:00] progress 6900 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:03:11] progress 6910 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h[22:03:11] progress 6910 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+
+[22:03:21] progress 6920 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:03:21] progress 6920 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:03:32] progress 6930 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:03:32] progress 6930 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:03:42] progress 6940 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:03:42] progress 6940 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:03:52] progress 6950 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:03:52] progress 6950 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:04:03] progress 6960 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:04:03] progress 6960 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:04:13] progress 6970 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:04:13] progress 6970 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:04:24] progress 6980 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:04:24] progress 6980 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:04:34] progress 6990 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:04:34] progress 6990 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:04:44] progress 7000 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:04:44] progress 7000 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:04:55] progress 7010 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:04:55] progress 7010 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:05:05] progress 7020 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:05:05] progress 7020 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:05:16] progress 7030 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:05:16] progress 7030 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:05:26] progress 7040 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:05:26] progress 7040 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:05:37] progress 7050 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:05:37] progress 7050 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:05:47] progress 7060 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:05:47] progress 7060 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:05:57] progress 7070 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:05:57] progress 7070 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:06:08] progress 7080 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:06:08] progress 7080 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:06:18] progress 7090 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:06:18] progress 7090 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:06:29] progress 7100 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:06:29] progress 7100 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:06:39] progress 7110 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:06:39] progress 7110 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.9h
+[22:06:50] progress 7120 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:06:50] progress 7120 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:07:00] progress 7130 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:07:00] progress 7130 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:07:10] progress 7140 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:07:10] progress 7140 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:07:21] progress 7150 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:07:21] progress 7150 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:07:31] progress 7160 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+
+[22:07:42] progress 7170 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+
+[22:07:52] progress 7180 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:07:52] progress 7180 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:08:03] progress 7190 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:08:03] progress 7190 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:08:13] progress 7200 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:08:13] progress 7200 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:08:23] progress 7210 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:08:23] progress 7210 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:08:34] progress 7220 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:08:34] progress 7220 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:08:44] progress 7230 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:08:44] progress 7230 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:08:55] progress 7240 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:08:55] progress 7240 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:09:05] progress 7250 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:09:05] progress 7250 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:09:15] progress 7260 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:09:15] progress 7260 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:09:26] progress 7270 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:09:26] progress 7270 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:09:36] progress 7280 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:09:36] progress 7280 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:09:47] progress 7290 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+
+[22:09:57] progress 7300 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:09:57] progress 7300 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:10:08] progress 7310 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:10:08] progress 7310 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:10:18] progress 7320 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:10:18] progress 7320 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:10:28] progress 7330 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:10:28] progress 7330 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:10:39] progress 7340 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:10:39] progress 7340 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:10:49] progress 7350 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:10:49] progress 7350 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:11:00] progress 7360 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:11:00] progress 7360 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:11:10] progress 7370 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:11:10] progress 7370 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:11:21] progress 7380 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:11:21] progress 7380 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:11:31] progress 7390 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:11:31] progress 7390 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:11:42] progress 7400 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:11:42] progress 7400 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:11:52] progress 7410 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:11:52] progress 7410 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:12:02] progress 7420 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:12:02] progress 7420 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:12:13] progress 7430 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:12:13] progress 7430 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:12:23] progress 7440 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:12:23] progress 7440 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:12:34] progress 7450 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:12:34] progress 7450 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.8h
+[22:12:44] progress 7460 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:12:44] progress 7460 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:12:54] progress 7470 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:12:54] progress 7470 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:13:05] progress 7480 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:13:05] progress 7480 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:13:15] progress 7490 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:13:15] progress 7490 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:13:26] progress 7500 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:13:26] progress 7500 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:13:36] progress 7510 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:13:36] progress 7510 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:13:47] progress 7520 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:13:47] progress 7520 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:13:57] progress 7530 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:13:57] progress 7530 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:14:08] progress 7540 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:14:08] progress 7540 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:14:18] progress 7550 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:14:18] progress 7550 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:14:29] progress 7560 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:14:29] progress 7560 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:14:39] progress 7570 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:14:39] progress 7570 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:14:50] progress 7580 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:14:50] progress 7580 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:15:00] progress 7590 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:15:00] progress 7590 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:15:10] progress 7600 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:15:10] progress 7600 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:15:21] progress 7610 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:15:21] progress 7610 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:15:31] progress 7620 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:15:31] progress 7620 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:15:42] progress 7630 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:15:42] progress 7630 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:15:52] progress 7640 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:15:52] progress 7640 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:16:03] progress 7650 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:16:03] progress 7650 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:16:13] progress 7660 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:16:13] progress 7660 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:16:24] progress 7670 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:16:24] progress 7670 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:16:34] progress 7680 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:16:34] progress 7680 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:16:45] progress 7690 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:16:45] progress 7690 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:16:55] progress 7700 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:16:55] progress 7700 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:17:05] progress 7710 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:17:05] progress 7710 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:17:16] progress 7720 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:17:16] progress 7720 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:17:26] progress 7730 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:17:26] progress 7730 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:17:37] progress 7740 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:17:37] progress 7740 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:17:47] progress 7750 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:17:47] progress 7750 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:17:58] progress 7760 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:17:58] progress 7760 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:18:08] progress 7770 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:18:08] progress 7770 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:18:19] progress 7780 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:18:19] progress 7780 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:18:29] progress 7790 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:18:29] progress 7790 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.7h
+[22:18:40] progress 7800 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:18:40] progress 7800 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:18:50] progress 7810 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:18:50] progress 7810 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:19:01] progress 7820 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:19:01] progress 7820 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:19:11] progress 7830 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:19:11] progress 7830 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:19:21] progress 7840 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:19:21] progress 7840 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:19:32] progress 7850 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:19:32] progress 7850 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:19:42] progress 7860 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:19:42] progress 7860 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:19:53] progress 7870 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:19:53] progress 7870 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:20:03] progress 7880 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:20:03] progress 7880 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:20:14] progress 7890 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:20:14] progress 7890 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:20:24] progress 7900 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:20:24] progress 7900 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:20:34] progress 7910 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:20:34] progress 7910 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:20:45] progress 7920 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:20:45] progress 7920 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:20:55] progress 7930 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:20:55] progress 7930 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:21:06] progress 7940 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:21:06] progress 7940 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:21:16] progress 7950 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:21:16] progress 7950 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:21:27] progress 7960 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:21:27] progress 7960 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:21:37] progress 7970 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:21:37] progress 7970 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:21:48] progress 7980 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:21:48] progress 7980 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:21:58] progress 7990 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:21:58] progress 7990 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:22:08] progress 8000 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:22:08] progress 8000 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:22:19] progress 8010 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:22:19] progress 8010 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:22:29] progress 8020 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:22:29] progress 8020 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:22:40] progress 8030 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:22:40] progress 8030 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:22:50] progress 8040 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:22:50] progress 8040 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:23:00] progress 8050 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:23:00] progress 8050 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:23:11] progress 8060 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:23:11] progress 8060 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:23:21] progress 8070 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:23:21] progress 8070 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:23:32] progress 8080 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:23:32] progress 8080 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:23:42] progress 8090 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:23:42] progress 8090 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:23:53] progress 8100 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:23:53] progress 8100 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:24:03] progress 8110 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:24:03] progress 8110 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:24:13] progress 8120 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:24:13] progress 8120 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:24:24] progress 8130 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:24:24] progress 8130 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.6h
+[22:24:34] progress 8140 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+
+[22:24:45] progress 8150 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+
+[22:24:55] progress 8160 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:24:55] progress 8160 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:25:06] progress 8170 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:25:06] progress 8170 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:25:16] progress 8180 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:25:16] progress 8180 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:25:26] progress 8190 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:25:26] progress 8190 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:25:37] progress 8200 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:25:37] progress 8200 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:25:47] progress 8210 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:25:47] progress 8210 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:25:58] progress 8220 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:25:58] progress 8220 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:26:08] progress 8230 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:26:08] progress 8230 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:26:18] progress 8240 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:26:18] progress 8240 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:26:29] progress 8250 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:26:29] progress 8250 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:26:39] progress 8260 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:26:39] progress 8260 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:26:50] progress 8270 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:26:50] progress 8270 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:27:00] progress 8280 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+
+[22:27:11] progress 8290 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+
+[22:27:21] progress 8300 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:27:21] progress 8300 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:27:31] progress 8310 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:27:31] progress 8310 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:27:42] progress 8320 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:27:42] progress 8320 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:27:52] progress 8330 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:27:52] progress 8330 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:28:03] progress 8340 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:28:03] progress 8340 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:28:13] progress 8350 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:28:13] progress 8350 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:28:24] progress 8360 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:28:24] progress 8360 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:28:34] progress 8370 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:28:34] progress 8370 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:28:45] progress 8380 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:28:45] progress 8380 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:28:55] progress 8390 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:28:55] progress 8390 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:29:05] progress 8400 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:29:05] progress 8400 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:29:16] progress 8410 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:29:16] progress 8410 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:29:26] progress 8420 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:29:26] progress 8420 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:29:37] progress 8430 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:29:37] progress 8430 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:29:47] progress 8440 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:29:47] progress 8440 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:29:58] progress 8450 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:29:58] progress 8450 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:30:08] progress 8460 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:30:08] progress 8460 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:30:19] progress 8470 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:30:19] progress 8470 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.5h
+[22:30:29] progress 8480 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:30:29] progress 8480 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:30:39] progress 8490 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:30:39] progress 8490 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:30:50] progress 8500 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:30:50] progress 8500 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:31:00] progress 8510 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:31:00] progress 8510 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:31:11] progress 8520 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:31:11] progress 8520 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:31:21] progress 8530 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:31:21] progress 8530 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:31:31] progress 8540 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:31:31] progress 8540 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:31:42] progress 8550 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:31:42] progress 8550 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:31:52] progress 8560 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+
+[22:32:03] progress 8570 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:32:03] progress 8570 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:32:13] progress 8580 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:32:13] progress 8580 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:32:24] progress 8590 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:32:24] progress 8590 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:32:34] progress 8600 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h[22:32:34] progress 8600 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+
+[22:32:45] progress 8610 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:32:45] progress 8610 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:32:55] progress 8620 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:32:55] progress 8620 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:33:05] progress 8630 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:33:05] progress 8630 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:33:16] progress 8640 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+
+[22:33:26] progress 8650 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:33:26] progress 8650 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:33:37] progress 8660 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:33:37] progress 8660 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:33:47] progress 8670 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:33:47] progress 8670 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:33:57] progress 8680 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:33:57] progress 8680 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:34:08] progress 8690 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:34:08] progress 8690 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:34:18] progress 8700 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:34:18] progress 8700 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:34:29] progress 8710 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:34:29] progress 8710 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:34:39] progress 8720 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+
+[22:34:50] progress 8730 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:34:50] progress 8730 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:35:00] progress 8740 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:35:00] progress 8740 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:35:11] progress 8750 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:35:11] progress 8750 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:35:21] progress 8760 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+
+[22:35:31] progress 8770 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+
+[22:35:42] progress 8780 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:35:42] progress 8780 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:35:52] progress 8790 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:35:52] progress 8790 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:36:03] progress 8800 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:36:03] progress 8800 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.4h
+[22:36:13] progress 8810 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:36:13] progress 8810 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:36:24] progress 8820 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+
+[22:36:34] progress 8830 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:36:34] progress 8830 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:36:44] progress 8840 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:36:44] progress 8840 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:36:55] progress 8850 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+
+[22:37:05] progress 8860 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:37:05] progress 8860 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:37:16] progress 8870 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:37:16] progress 8870 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:37:26] progress 8880 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:37:26] progress 8880 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:37:37] progress 8890 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:37:37] progress 8890 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:37:47] progress 8900 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:37:47] progress 8900 done, 0 skipped, 0 failed | 0.94 img/s | ETA 0.3h
+[22:37:58] progress 8910 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:37:58] progress 8910 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:38:08] progress 8920 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:38:08] progress 8920 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:38:18] progress 8930 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:38:18] progress 8930 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:38:29] progress 8940 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:38:29] progress 8940 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:38:39] progress 8950 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:38:39] progress 8950 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:38:50] progress 8960 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+
+[22:39:00] progress 8970 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:39:00] progress 8970 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:39:11] progress 8980 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:39:11] progress 8980 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:39:21] progress 8990 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:39:21] progress 8990 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:39:31] progress 9000 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:39:31] progress 9000 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:39:42] progress 9010 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:39:42] progress 9010 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:39:52] progress 9020 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:39:52] progress 9020 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:40:03] progress 9030 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:40:03] progress 9030 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:40:13] progress 9040 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:40:13] progress 9040 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:40:24] progress 9050 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:40:24] progress 9050 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:40:34] progress 9060 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:40:34] progress 9060 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:40:45] progress 9070 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:40:45] progress 9070 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:40:55] progress 9080 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:40:55] progress 9080 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:41:05] progress 9090 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:41:05] progress 9090 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:41:16] progress 9100 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:41:16] progress 9100 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:41:26] progress 9110 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:41:26] progress 9110 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:41:37] progress 9120 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:41:37] progress 9120 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:41:47] progress 9130 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+
+[22:41:58] progress 9140 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:41:58] progress 9140 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.3h
+[22:42:08] progress 9150 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:42:08] progress 9150 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:42:19] progress 9160 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:42:19] progress 9160 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:42:29] progress 9170 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:42:29] progress 9170 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:42:39] progress 9180 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:42:39] progress 9180 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:42:50] progress 9190 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+
+[22:43:00] progress 9200 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:43:00] progress 9200 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:43:11] progress 9210 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:43:11] progress 9210 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:43:21] progress 9220 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:43:21] progress 9220 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:43:32] progress 9230 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:43:32] progress 9230 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:43:42] progress 9240 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+
+[22:43:53] progress 9250 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:43:53] progress 9250 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:44:03] progress 9260 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:44:03] progress 9260 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:44:13] progress 9270 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:44:13] progress 9270 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:44:24] progress 9280 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:44:24] progress 9280 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:44:34] progress 9290 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:44:34] progress 9290 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:44:45] progress 9300 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:44:45] progress 9300 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:44:55] progress 9310 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:44:55] progress 9310 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:45:06] progress 9320 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:45:06] progress 9320 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:45:16] progress 9330 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:45:16] progress 9330 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:45:27] progress 9340 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:45:27] progress 9340 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:45:37] progress 9350 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:45:37] progress 9350 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:45:47] progress 9360 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:45:47] progress 9360 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:45:58] progress 9370 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:45:58] progress 9370 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:46:08] progress 9380 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:46:08] progress 9380 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:46:19] progress 9390 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:46:19] progress 9390 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:46:29] progress 9400 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:46:29] progress 9400 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:46:40] progress 9410 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:46:40] progress 9410 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:46:50] progress 9420 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h[22:46:50] progress 9420 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+
+[22:47:01] progress 9430 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:47:01] progress 9430 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:47:11] progress 9440 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:47:11] progress 9440 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:47:21] progress 9450 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:47:21] progress 9450 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:47:32] progress 9460 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:47:32] progress 9460 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:47:42] progress 9470 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:47:42] progress 9470 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:47:53] progress 9480 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:47:53] progress 9480 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.2h
+[22:48:03] progress 9490 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:48:03] progress 9490 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:48:14] progress 9500 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:48:14] progress 9500 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:48:24] progress 9510 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:48:24] progress 9510 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:48:35] progress 9520 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:48:35] progress 9520 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:48:45] progress 9530 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:48:45] progress 9530 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:48:56] progress 9540 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:48:56] progress 9540 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:49:06] progress 9550 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:49:06] progress 9550 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:49:16] progress 9560 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:49:16] progress 9560 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:49:27] progress 9570 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:49:27] progress 9570 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:49:37] progress 9580 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:49:37] progress 9580 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:49:48] progress 9590 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:49:48] progress 9590 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:49:58] progress 9600 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:49:58] progress 9600 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:50:09] progress 9610 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:50:09] progress 9610 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:50:19] progress 9620 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:50:19] progress 9620 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:50:30] progress 9630 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:50:30] progress 9630 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:50:40] progress 9640 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:50:40] progress 9640 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:50:50] progress 9650 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:50:50] progress 9650 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:51:01] progress 9660 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:51:01] progress 9660 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:51:11] progress 9670 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:51:11] progress 9670 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:51:22] progress 9680 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:51:22] progress 9680 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:51:32] progress 9690 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:51:32] progress 9690 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:51:43] progress 9700 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+
+[22:51:53] progress 9710 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:51:53] progress 9710 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:52:04] progress 9720 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:52:04] progress 9720 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:52:14] progress 9730 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h[22:52:14] progress 9730 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+
+[22:52:25] progress 9740 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:52:25] progress 9740 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:52:35] progress 9750 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:52:35] progress 9750 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:52:45] progress 9760 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:52:45] progress 9760 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:52:56] progress 9770 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:52:56] progress 9770 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:53:06] progress 9780 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:53:06] progress 9780 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:53:17] progress 9790 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:53:17] progress 9790 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:53:27] progress 9800 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:53:27] progress 9800 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:53:38] progress 9810 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:53:38] progress 9810 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:53:48] progress 9820 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:53:48] progress 9820 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.1h
+[22:53:59] progress 9830 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:53:59] progress 9830 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:54:09] progress 9840 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:54:09] progress 9840 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:54:19] progress 9850 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:54:19] progress 9850 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:54:30] progress 9860 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:54:30] progress 9860 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:54:40] progress 9870 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:54:40] progress 9870 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:54:51] progress 9880 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:54:51] progress 9880 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:55:01] progress 9890 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:55:01] progress 9890 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:55:12] progress 9900 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:55:12] progress 9900 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:55:22] progress 9910 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:55:22] progress 9910 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:55:33] progress 9920 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:55:33] progress 9920 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:55:43] progress 9930 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:55:43] progress 9930 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:55:53] progress 9940 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:55:53] progress 9940 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:56:04] progress 9950 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:56:04] progress 9950 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:56:14] progress 9960 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:56:14] progress 9960 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:56:25] progress 9970 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:56:25] progress 9970 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:56:35] progress 9980 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:56:35] progress 9980 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:56:46] progress 9990 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+
+[22:56:56] progress 10000 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:56:56] progress 10000 done, 0 skipped, 0 failed | 0.95 img/s | ETA 0.0h
+[22:56:56] DONE run: 10000 generated, 0 skipped, 0 failed in 176.1 min[22:56:56] DONE run: 10000 generated, 0 skipped, 0 failed in 176.1 min
+
